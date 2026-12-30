@@ -1,29 +1,24 @@
-2:02
-VPN
-◇ github.com/shink
-0.22 46
-KB/S
-4G
-461 $4611
-+
-18
-shinkawaina35-afk
-patthan-five-books
-Code Issues Pull requests
-patthan-five-books
-← Files
-Q
-pubspec.yaml
-Cancel changes
-Commit changes...
-Edit
-Preview
-Spaces
-2
-1
-Enter file contents here
->
-65%
-More
-in main
-No wrap
+name: patthan_five_books
+description: ပဋ္ဌာန်း ၅ ကျမ်း မြန်မာပြန် Android Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  syncfusion_flutter_pdfviewer: ^28.2.12
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pdf/
